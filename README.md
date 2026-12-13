@@ -25,20 +25,15 @@
 
 ---
 
-## `$ whoami`
+## About
 
-```python
-class AbdelrahmanEmad:
-    role      = "Final-year CS student — Cairo University, Faculty of Computers and AI"
-    focus     = ["machine learning", "data engineering", "AI evaluation"]
-    stack     = ["Python", "PyTorch", "scikit-learn", "pandas", "SQL Server"]
-    shipping  = "end-to-end ML projects — documented, versioned and reproducible"
-    open_to   = "AI · data science · data engineering internships (remote)"
-```
+I am Abdelrahman, a final-year Computer Science student at Cairo University (FCAI). I build machine learning systems end to end, and I spend as much time checking whether a result can be trusted as I do training it — comparing against baselines, reading class-level metrics, inspecting failure cases and using SHAP to see what the model is actually reacting to.
 
-I like the part of machine learning that most people skip: **checking whether the result can be trusted.**
-I train models, compare them against baselines, look at class-level metrics and error cases, and use
-SHAP to see what the model is actually reacting to — then I write down the limits.
+- **Focus** — machine learning, data pipelines, AI evaluation
+- **Stack** — Python, PyTorch, scikit-learn, pandas, SQL Server
+- **Currently** — Data Analytics scholar at the Digital Egypt Pioneers Initiative (DEPI), with HCIA-AI V4.0
+  (Huawei ICT Academy) and AI Career Essentials (ALX Africa) certificates
+- **Open to** — remote AI, data science and data engineering internships
 
 <table>
 <tr>
@@ -109,34 +104,6 @@ Reproducible notebooks, documented decisions and clear limits. If it cannot be r
 <img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-1F2430?style=for-the-badge&logo=kaggle&logoColor=20BEFF">
 
 </div>
-
-<details>
-<summary><b>🔍 How I evaluate a model before trusting it</b> &nbsp;<i>(click)</i></summary>
-
-<br>
-
-1. **Split properly** — held-out data, no leakage from preprocessing, group by subject when samples repeat.
-2. **Baseline first** — a simple model has to be beaten to justify anything deeper.
-3. **Look past accuracy** — class-level precision/recall and the confusion matrix show *which* mistakes a model makes.
-4. **Inspect failures** — similar activities or edge cases get looked at one by one, not averaged away.
-5. **Explain the signal** — SHAP shows which features actually drive a prediction; if it looks wrong, the model is wrong.
-6. **Write the limit** — every result ships with a sentence on when it should *not* be used.
-
-That habit came from my HAR project, where nine model families disagreed on the hard classes — the interesting part was finding out why.
-
-</details>
-
-<details>
-<summary><b>📚 Next on my list</b> &nbsp;<i>(click)</i></summary>
-
-<br>
-
-`FastAPI` · `Docker` · `Airflow` · `dbt` · `RAG + vector databases` · `LLM evaluation`
-
-I am currently a Data Analytics scholar at the **Digital Egypt Pioneers Initiative (DEPI)** and hold
-**HCIA-AI V4.0** (Huawei ICT Academy) and **AI Career Essentials** (ALX Africa) certificates.
-
-</details>
 
 <div align="center">
 
