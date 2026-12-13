@@ -8,9 +8,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=7AA2F7&center=true&vCenter=true&width=700&height=70&lines=Abdelrahman+Emad;I+build+AI+systems+and+evaluate+them;Python+%C2%B7+PyTorch+%C2%B7+scikit-learn+%C2%B7+SQL" alt="Abdelrahman Emad" />
 
-<h3>Final-year Computer Science student · Cairo University (FCAI)</h3>
+<h3>AI Engineering student · Cairo University (FCAI)</h3>
 
-<p><b>Machine learning · data pipelines · the evaluation work that makes AI trustworthy</b></p>
+<p><b>I build AI systems — and check them before I trust them.</b></p>
 
 <p>
   <a href="mailto:abdelrahmanw5278@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1F2430?style=for-the-badge&logo=gmail&logoColor=EA4335"></a>
@@ -27,36 +27,11 @@
 
 ## About
 
-I am Abdelrahman, a final-year Computer Science student at Cairo University (FCAI). I build machine learning systems end to end, and I spend as much time checking whether a result can be trusted as I do training it — comparing against baselines, reading class-level metrics, inspecting failure cases and using SHAP to see what the model is actually reacting to.
+I'm Abdelrahman, a final-year **AI student** at Cairo University (FCAI). I like building things that learn from data — taking an idea from a messy dataset to something that actually works.
 
-- **Focus** — machine learning, data pipelines, AI evaluation
-- **Stack** — Python, PyTorch, scikit-learn, pandas, SQL Server
-- **Currently** — Data Analytics scholar at the Digital Egypt Pioneers Initiative (DEPI), with HCIA-AI V4.0
-  (Huawei ICT Academy) and AI Career Essentials (ALX Africa) certificates
-- **Open to** — remote AI, data science and data engineering internships
+What I enjoy most is the checking part: does it work, where does it fail, and when should it not be trusted. Most of my projects are small, documented and reproducible, because that is how I learn fastest.
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-#### 🔬 Build
-End-to-end pipelines: raw sensor data and messy CSVs → cleaning → features → trained model → evaluation report.
-
-</td>
-<td width="33%" valign="top">
-
-#### 📊 Measure
-Baselines first. Accuracy is never enough: class-level metrics, confusion between similar classes, failure cases, explained with SHAP.
-
-</td>
-<td width="33%" valign="top">
-
-#### 📦 Ship
-Reproducible notebooks, documented decisions and clear limits. If it cannot be re-run, it does not count.
-
-</td>
-</tr>
-</table>
+I'm looking for an **AI engineering internship** where I can build real features with a team and learn from people who ship.
 
 ---
 
@@ -69,7 +44,7 @@ Reproducible notebooks, documented decisions and clear limits. If it cannot be r
 | **[Encrypting Program — 10 Ciphers](https://github.com/Eng0Abdo/encrypting_program)** | C++ tool implementing 10 classical ciphers (Affine, Route, Atbash, Vigenère, Baconian, Polybius, Morse, XOR, Rail-fence, Substitution) with encrypt/decrypt and input validation. Team project — I wrote Route, Atbash, Vigenère and integrated the suite. | `C++` `OOP` |
 | **[Vole Machine Simulator](https://github.com/Eng0Abdo/Vole-Machine-Simulator)** | A simulated CPU: registers, program counter, instruction cycle and an ALU that decodes hex, so you can watch a stored program execute step by step. | `C++` `Computer architecture` |
 
-<sub>Also built, not public: a **SQL Server + C#/WinForms rental management system** (normalised schema, role-based dashboards) and a **Power BI game-sales analysis**. Happy to walk through them.</sub>
+<sub>Also built, not public: a **C#/SQL Server rental management system** with a normalised schema and role-based access. Happy to walk through it.</sub>
 
 ---
 
@@ -89,15 +64,11 @@ Reproducible notebooks, documented decisions and clear limits. If it cannot be r
 <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-1F2430?style=for-the-badge&logo=scikitlearn&logoColor=F7931E">
 <img alt="pandas" src="https://img.shields.io/badge/pandas-1F2430?style=for-the-badge&logo=pandas&logoColor=150458">
 <img alt="NumPy" src="https://img.shields.io/badge/NumPy-1F2430?style=for-the-badge&logo=numpy&logoColor=013243">
+<img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-1F2430?style=for-the-badge">
 <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-1F2430?style=for-the-badge&logo=jupyter&logoColor=F37626">
 
-**Data & reporting**<br>
-<img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-1F2430?style=for-the-badge">
-<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-1F2430?style=for-the-badge">
-<img alt="Excel" src="https://img.shields.io/badge/Excel-1F2430?style=for-the-badge">
-<img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-1F2430?style=for-the-badge">
-
 **Shipping & tools**<br>
+<img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-1F2430?style=for-the-badge">
 <img alt="Django" src="https://img.shields.io/badge/Django-1F2430?style=for-the-badge&logo=django&logoColor=44B78B">
 <img alt="Git" src="https://img.shields.io/badge/Git-1F2430?style=for-the-badge&logo=git&logoColor=F05032">
 <img alt="GitHub" src="https://img.shields.io/badge/GitHub-1F2430?style=for-the-badge&logo=github&logoColor=FFFFFF">
@@ -125,9 +96,9 @@ Reproducible notebooks, documented decisions and clear limits. If it cannot be r
 
 ## Contact
 
-I am looking for a **remote AI / data internship** where evaluation is taken as seriously as modelling.
+Open to **AI engineering internships** — and always happy to talk about a project.
 Fastest way to reach me: **abdelrahmanw5278@gmail.com**
 
 <a href="mailto:abdelrahmanw5278@gmail.com"><img alt="Say hello" src="https://img.shields.io/badge/Say%20hello-7AA2F7?style=for-the-badge&logo=gmail&logoColor=0D1117"></a>
 
-<sub>Cairo, Egypt · open to remote · Arabic (native) · English (professional)</sub>
+<sub>Cairo, Egypt · Arabic (native) · English (professional)</sub>
